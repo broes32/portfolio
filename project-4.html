@@ -14,27 +14,29 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="icon" href="assets/images/logo.webp" />
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/footer.js"></script>
   </head>
   <body>
     <a
       href="#inhoud"
-      class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sr-only focus:not-sr-only focus:absolute focus:m-2 focus:px-4 focus:py-2 bg-white border border-gray-400 rounded-lg"
+      class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sr-only focus:not-sr-only focus:absolute focus:m-2 focus:px-4 focus:py-2 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg"
       >Ga naar de inhoud</a
     >
     <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col gap-6">
       <header
-        class="flex flex-wrap items-center justify-between gap-4 border border-gray-300 rounded-lg px-4 py-4"
+        class="flex flex-wrap items-center justify-between gap-4 border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-4"
       >
         <a
           href="index.html"
           class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 flex items-center gap-4 no-underline"
         >
           <img
-            src="assets/images/logo.png"
+            src="assets/images/logo.webp"
             alt="Logo van Giel Steegmans"
             width="600"
             height="350"
@@ -47,7 +49,7 @@
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
         <label
           for="menu-knop"
-          class="md:hidden inline-flex items-center gap-2 border border-gray-300 rounded px-3 py-2 hover:bg-white"
+          class="md:hidden inline-flex items-center gap-2 border border-gray-300 dark:border-gray-600 rounded px-3 py-2 hover:bg-white dark:hover:bg-gray-700"
         >
           <svg
             class="size-5"
@@ -71,7 +73,7 @@
             <li>
               <a
                 href="index.html"
-                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700"
                 >Home</a
               >
             </li>
@@ -79,14 +81,14 @@
               <div class="flex items-center gap-2">
                 <a
                   href="portfolio.html"
-                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white"
+                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700"
                   >Portfolio</a
                 >
                 <button
                   type="button"
                   id="submenu-knop"
                   aria-expanded="false"
-                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 inline-flex items-center p-2 rounded hover:bg-white"
+                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 inline-flex items-center p-2 rounded hover:bg-white dark:hover:bg-gray-700"
                 >
                   <svg
                     class="size-5"
@@ -106,7 +108,7 @@
               </div>
               <ul
                 id="submenu-portfolio"
-                class="hidden md:absolute md:top-full md:left-0 z-10 mt-2 w-full md:w-64 bg-white border border-gray-300 rounded-lg p-2"
+                class="hidden md:absolute md:top-full md:left-0 z-10 mt-2 w-full md:w-64 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg p-2"
               >
                 <li>
                   <a
@@ -118,35 +120,35 @@
                 <li>
                   <a
                     href="project-2.html"
-                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
                     >Project 2</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-3.html"
-                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
                     >Project 3</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-4.html"
-                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
                     >Project 4</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-5.html"
-                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
                     >Project 5</a
                   >
                 </li>
                 <li>
                   <a
                     href="project-6.html"
-                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
                     >Project 6</a
                   >
                 </li>
@@ -155,10 +157,11 @@
             <li>
               <a
                 href="contact.html"
-                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700"
                 >Contact</a
               >
             </li>
+          <li><button type="button" id="dark-mode-knop" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700">Donkere modus</button></li>
           </ul>
         </nav>
       </header>
@@ -166,7 +169,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <main
           id="inhoud"
-          class="lg:col-span-3 bg-white border border-gray-300 rounded-lg p-6"
+          class="lg:col-span-3 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg p-6"
         >
           <h1
             class="text-(--kleur-accent) text-xl md:text-4xl font-semibold tracking-tight leading-tight"
@@ -177,9 +180,9 @@
       </div>
 
       <footer
-        class="flex flex-col sm:flex-row sm:justify-between gap-4 border border-gray-300 rounded-lg px-4 py-4"
+        class="flex flex-col sm:flex-row sm:justify-between gap-4 border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-4"
       >
-        <p>&copy; 2026 Giel Steegmans</p>
+        <p>&copy; <span id="jaar"></span> Giel Steegmans</p>
         <ul class="flex flex-wrap gap-4">
           <li>
             <a

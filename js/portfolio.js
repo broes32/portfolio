@@ -28,6 +28,8 @@ async function toonProjecten() {
             const afbeelding = kaart.querySelector('img');
             afbeelding.src = project.afbeelding;
             afbeelding.alt = project.alt;
+            afbeelding.width = project.breedte;
+            afbeelding.height = project.hoogte;
 
             kaart.querySelector('h2').textContent = project.titel;
             kaart.querySelector('p').textContent = project.samenvatting;

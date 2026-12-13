@@ -1,116 +1,322 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="nl-BE">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Projecten — portfolio van Giel Steegmans</title>
-    <meta name="description" content="Een overzicht van de websites en designprojecten die Giel Steegmans maakte, voor school en voor zichzelf.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="icon" href="assets/images/logo.png">
-    <link rel="stylesheet" href="css/tailwind.css">
-    <link rel="stylesheet" href="css/style.css">
+    <meta
+      name="description"
+      content="Een overzicht van de websites en designprojecten die Giel Steegmans maakte, voor school en voor zichzelf."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/images/logo.webp" />
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/style.css" />
     <script defer src="js/portfolio.js"></script>
     <script defer src="js/github.js"></script>
     <script defer src="js/menu.js"></script>
-
-</head>
-<body>
-    <a href="#inhoud" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sr-only focus:not-sr-only focus:absolute focus:m-2 focus:px-4 focus:py-2 bg-white border border-gray-400 rounded-lg">Ga naar de inhoud</a>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/footer.js"></script>
+  </head>
+  <body>
+    <a
+      href="#inhoud"
+      class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 sr-only focus:not-sr-only focus:absolute focus:m-2 focus:px-4 focus:py-2 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg"
+      >Ga naar de inhoud</a
+    >
     <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col gap-6">
+      <header
+        class="flex flex-wrap items-center justify-between gap-4 border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-4"
+      >
+        <a
+          href="index.html"
+          class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 flex items-center gap-4 no-underline"
+        >
+          <img
+            src="assets/images/logo.webp"
+            alt="Logo van Giel Steegmans"
+            width="600"
+            height="350"
+            class="w-24 h-auto"
+          />
+          <span class="text-xl font-semibold tracking-tight"
+            >Giel Steegmans</span
+          >
+        </a>
+        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+        <label
+          for="menu-knop"
+          class="md:hidden inline-flex items-center gap-2 border border-gray-300 dark:border-gray-600 rounded px-3 py-2 hover:bg-white dark:hover:bg-gray-700"
+        >
+          <svg
+            class="size-5"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 6h16" />
+            <path d="M4 12h16" />
+            <path d="M4 18h16" />
+          </svg>
+          Menu
+        </label>
+        <nav class="hidden peer-checked:block md:block w-full md:w-auto">
+          <ul class="flex flex-col md:flex-row gap-2">
+            <li>
+              <a
+                href="index.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700"
+                >Home</a
+              >
+            </li>
+            <li class="relative">
+              <div class="flex items-center gap-2">
+                <a
+                  href="portfolio.html"
+                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded bg-(--kleur-donker) text-white font-semibold"
+                  aria-current="page"
+                  >Portfolio</a
+                >
+                <button
+                  type="button"
+                  id="submenu-knop"
+                  aria-expanded="false"
+                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 inline-flex items-center p-2 rounded hover:bg-white dark:hover:bg-gray-700"
+                >
+                  <svg
+                    class="size-5"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                  <span class="sr-only">Projecten</span>
+                </button>
+              </div>
+              <ul
+                id="submenu-portfolio"
+                class="hidden md:absolute md:top-full md:left-0 z-10 mt-2 w-full md:w-64 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg p-2"
+              >
+                <li>
+                  <a
+                    href="project-gamerhub.html"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                    >Gamerhub</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-2.html"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                    >Project 2</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-3.html"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                    >Project 3</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-4.html"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                    >Project 4</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-5.html"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                    >Project 5</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="project-6.html"
+                    class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                    >Project 6</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a
+                href="contact.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700"
+                >Contact</a
+              >
+            </li>
+          <li><button type="button" id="dark-mode-knop" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700">Donkere modus</button></li>
+          </ul>
+        </nav>
+      </header>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <main
+          id="inhoud"
+          class="lg:col-span-2 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg p-6"
+        >
+          <p
+            class="uppercase tracking-widest text-sm font-semibold text-gray-600 dark:text-gray-300 mb-2"
+          >
+            Mijn werk
+          </p>
+          <h1
+            class="text-(--kleur-accent) text-xl md:text-4xl font-semibold tracking-tight leading-tight mb-4"
+          >
+            Portfolio
+          </h1>
+          <p class="max-w-2xl text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-6">
+            Een overzicht van wat ik maakte voor school en voor mezelf.
+          </p>
+          <p id="laden" class="text-gray-600 dark:text-gray-300">Laden</p>
+          <p id="leeg" class="hidden text-gray-600 dark:text-gray-300">
+            Momenteel geen projecten, kom later terug
+          </p>
+          <p id="fout" class="hidden text-red-700 dark:text-red-400">
+            Projecten kunnen niet geladen worden, probeer opnieuw
+          </p>
+          <section
+            id="projecten"
+            aria-label="Projecten"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+          ></section>
+          <template id="kaart-sjabloon">
+            <article
+              class="overflow-hidden grid grid-cols-3 md:grid-cols-1 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm"
+            >
+              <img
+                src=""
+                alt=""
+                width="600"
+                height="360"
+                loading="lazy"
+                class="w-full h-full md:h-auto md:aspect-video object-cover"
+              />
+              <div class="col-span-2 md:col-span-1 p-4">
+                <h2 class="text-xl font-semibold tracking-tight mb-2"></h2>
+                <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-2"></p>
+                <a
+                  href=""
+                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 underline hover:no-underline"
+                ></a>
+              </div>
+            </article>
+          </template>
+          <section class="mt-6">
+            <h2 class="text-xl font-semibold tracking-tight mb-2">
+              Mijn GitHub
+            </h2>
+            <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
+              Dit zijn de projecten waar ik het laatst aan werkte, rechtstreeks
+              van mijn GitHub.
+            </p>
+            <p id="github-laden" class="text-gray-600 dark:text-gray-300">Laden</p>
+            <p id="github-leeg" class="hidden text-gray-600 dark:text-gray-300">
+              Geen projecten gevonden, kom later terug.
+            </p>
+            <p id="github-fout" class="hidden text-red-700 dark:text-red-400">
+              GitHub kan niet geladen worden, probeer opnieuw
+            </p>
+            <ul
+              id="github-lijst"
+              class="grid grid-cols-1 md:grid-cols-2 gap-4"
+            ></ul>
+            <template id="repo-sjabloon">
+              <li class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4">
+                <h3 class="text-xl font-semibold tracking-tight mb-2"></h3>
+                <p class="repo-beschrijving text-gray-600 dark:text-gray-300 mb-2"></p>
+                <p class="repo-datum text-sm text-gray-600 dark:text-gray-300 mb-2"></p>
+                <a
+                  href=""
+                  class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 underline hover:no-underline"
+                  >Bekijk op GitHub</a
+                >
+              </li>
+            </template>
+          </section>
+        </main>
 
-        <header class="flex flex-wrap items-center justify-between gap-4 border border-gray-300 rounded-lg px-4 py-4">
-            <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 flex items-center gap-4 no-underline">
-                <img src="assets/images/logo.png" alt="Logo van Giel Steegmans" width="600" height="350" class="w-24 h-auto">
-                <span class="text-xl font-semibold tracking-tight">Giel Steegmans</span>
-            </a>
-            <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden inline-flex items-center gap-2 border border-gray-300 rounded px-3 py-2 hover:bg-white">
-                <svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
-                Menu
-            </label>
-            <nav class="hidden peer-checked:block md:block w-full md:w-auto">
-                <ul class="flex flex-col md:flex-row gap-2">
-                        <li><a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white">Home</a></li>
-                        <li class="relative">
-                            <div class="flex items-center gap-2">
-                            <a href="portfolio.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded bg-(--kleur-donker) text-white font-semibold" aria-current="page">Portfolio</a>
-                                    <button type="button" id="submenu-knop" aria-expanded="false" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 inline-flex items-center p-2 rounded hover:bg-white"></button>
-                                    <svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                                    <span class="sr-only">Projecten</span>
-                                </button>
-                            </div>
-                            <ul id="submenu-portfolio" class="hidden md:absolute md:top-full md:left-0 z-10 mt-2 w-full md:w-64 bg-white border border-gray-300 rounded-lg p-2">
-                                <li><a href="project-gamerhub.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100">Gamerhub</a></li>
-                                <li><a href="project-2.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100">Project 2</a></li>
-                                <li><a href="project-3.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100">Project 3</a></li>
-                                <li><a href="project-4.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100">Project 4</a></li>
-                                <li><a href="project-5.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100">Project 5</a></li>
-                                <li><a href="project-6.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-gray-100">Project 6</a></li>
-                            </ul>
-                        </li>
-                        <li><a href="contact.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white">Contact</a></li>
-                </ul>
-            </nav>
-        </header>
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            <main id="inhoud" class="lg:col-span-2 bg-white border border-gray-300 rounded-lg p-6">
-                <p class="uppercase tracking-widest text-sm font-semibold text-gray-600 mb-2">Mijn werk</p>
-                <h1 class="text-(--kleur-accent) text-xl md:text-4xl font-semibold tracking-tight leading-tight mb-4">Portfolio</h1>
-                <p class="max-w-2xl text-xl text-gray-600 leading-relaxed mb-6">Een overzicht van wat ik maakte voor school en voor mezelf.</p>
-                <p id="laden" class="text-gray-600">Laden</p>
-                <p id="leeg" class="hidden text-gray-600">Momenteel geen projecten, kom later terug</p>
-                <p id="fout" class="hidden text-red-700">Projecten kunnen niet geladen worden, probeer opnieuw</p>
-                <section id="projecten" aria-label="Projecten" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></section>
-               <template id="kaart-sjabloon">
-                    <article class="overflow-hidden grid grid-cols-3 md:grid-cols-1 bg-white border border-gray-200 rounded-lg shadow-sm">
-                        <img src="" alt="" width="600" height="360" loading="lazy" class="w-full h-full md:h-auto md:aspect-video object-cover">
-                        <div class="col-span-2 md:col-span-1 p-4">
-                            <h2 class="text-xl font-semibold tracking-tight mb-2"></h2>
-                            <p class="text-gray-600 leading-relaxed mb-2"></p>
-                            <a href="" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 underline hover:no-underline"></a>
-                        </div>
-                    </article>
-                </template>
-                    <section class="mt-6">
-                    <h2 class="text-xl font-semibold tracking-tight mb-2">Mijn GitHub</h2>
-                    <p class="text-gray-600 leading-relaxed mb-4">Dit zijn de projecten waar ik het laatst aan werkte, rechtstreeks van mijn GitHub.</p>
-                    <p id="github-laden" class="text-gray-600">Laden</p>
-                    <p id="github-leeg" class="hidden text-gray-600">Geen projecten gevonden, kom later terug.</p>
-                    <p id="github-fout" class="hidden text-red-700">GitHub kan niet geladen worden, probeer opnieuw</p>
-                    <ul id="github-lijst" class="grid grid-cols-1 md:grid-cols-2 gap-4"></ul>
-                    <template id="repo-sjabloon">
-                        <li class="bg-white border border-gray-200 rounded-lg p-4">
-                            <h3 class="text-xl font-semibold tracking-tight mb-2"></h3>
-                            <p class="repo-beschrijving text-gray-600 mb-2"></p>
-                            <p class="repo-datum text-sm text-gray-600 mb-2"></p>
-                            <a href="" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 underline hover:no-underline">Bekijk op GitHub</a>
-                        </li>
-                    </template>
-                </section>
-            </main>
+        <aside class="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg p-6">
+          <h2 class="text-xl font-semibold tracking-tight mb-4">Categorieën</h2>
+          <ul class="flex flex-wrap lg:flex-col gap-1">
+            <li>
+              <a
+                href="portfolio.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                >Alle projecten</a
+              >
+            </li>
+            <li>
+              <a
+                href="portfolio.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                >IT</a
+              >
+            </li>
+            <li>
+              <a
+                href="portfolio.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                >Design</a
+              >
+            </li>
+            <li>
+              <a
+                href="portfolio.html"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100 dark:hover:bg-gray-700"
+                >Websites</a
+              >
+            </li>
+          </ul>
+        </aside>
+      </div>
 
-            <aside class="bg-white border border-gray-300 rounded-lg p-6">
-                <h2 class="text-xl font-semibold tracking-tight mb-4">Categorieën</h2>
-                <ul class="flex flex-wrap lg:flex-col gap-1">
-                    <li><a href="portfolio.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100">Alle projecten</a></li>
-                    <li><a href="portfolio.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100">IT</a></li>
-                    <li><a href="portfolio.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100">Design</a></li>
-                    <li><a href="portfolio.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-3 py-2 rounded hover:bg-gray-100">Websites</a></li>
-                </ul>
-            </aside>
-        </div>
-
-        <footer class="flex flex-col sm:flex-row sm:justify-between gap-4 border border-gray-300 rounded-lg px-4 py-4">
-            <p>&copy; 2026 Giel Steegmans</p>
-            <ul class="flex flex-wrap gap-4">
-                <li><a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 hover:underline">Home</a></li>
-                <li><a href="portfolio.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 hover:underline">Portfolio</a></li>
-                <li><a href="contact.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 hover:underline">Contact</a></li>
-            </ul>
-        </footer>
-
+      <footer
+        class="flex flex-col sm:flex-row sm:justify-between gap-4 border border-gray-300 dark:border-gray-600 rounded-lg px-4 py-4"
+      >
+        <p>&copy; <span id="jaar"></span> Giel Steegmans</p>
+        <ul class="flex flex-wrap gap-4">
+          <li>
+            <a
+              href="index.html"
+              class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 hover:underline"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="portfolio.html"
+              class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 hover:underline"
+              >Portfolio</a
+            >
+          </li>
+          <li>
+            <a
+              href="contact.html"
+              class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 hover:underline"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </footer>
     </div>
-</body>
+  </body>
 </html>

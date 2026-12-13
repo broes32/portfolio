@@ -1,0 +1,1 @@
+document.querySelector('#jaar').textContent = new Date().getFullYear();
