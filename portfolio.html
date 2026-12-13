@@ -15,6 +15,23 @@
       rel="stylesheet"
     />
     <link rel="icon" href="assets/images/logo.webp" />
+    <link
+      rel="canonical"
+      href="https://giel-steegmans.netlify.app/portfolio.html"
+    />
+    <meta property="og:title" content="Portfolio — Giel Steegmans" />
+    <meta
+      property="og:description"
+      content="Alle websites en designprojecten die ik maakte, voor school en voor mezelf."
+    />
+    <meta
+      property="og:url"
+      content="https://giel-steegmans.netlify.app/portfolio.html"
+    />
+    <meta
+      property="og:image"
+      content="https://giel-steegmans.netlify.app/assets/images/og-afbeelding.jpg"
+    />
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
     <script defer src="js/portfolio.js"></script>
@@ -164,7 +181,15 @@
                 >Contact</a
               >
             </li>
-          <li><button type="button" id="dark-mode-knop" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700">Donkere modus</button></li>
+            <li>
+              <button
+                type="button"
+                id="dark-mode-knop"
+                class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 block px-4 py-2 rounded hover:bg-white dark:hover:bg-gray-700"
+              >
+                Donkere modus
+              </button>
+            </li>
           </ul>
         </nav>
       </header>
@@ -183,7 +208,9 @@
           >
             Portfolio
           </h1>
-          <p class="max-w-2xl text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-6">
+          <p
+            class="max-w-2xl text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-6"
+          >
             Een overzicht van wat ik maakte voor school en voor mezelf.
           </p>
           <p id="laden" class="text-gray-600 dark:text-gray-300">Laden</p>
@@ -198,6 +225,16 @@
             aria-label="Projecten"
             class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
           ></section>
+          <noscript>
+            <ul>
+              <li><a href="project-gamerhub.html">Gamerhub</a></li>
+              <li><a href="project-2.html">Project 2</a></li>
+              <li><a href="project-3.html">Project 3</a></li>
+              <li><a href="project-4.html">Project 4</a></li>
+              <li><a href="project-5.html">Project 5</a></li>
+              <li><a href="project-6.html">Project 6</a></li>
+            </ul>
+          </noscript>
           <template id="kaart-sjabloon">
             <article
               class="overflow-hidden grid grid-cols-3 md:grid-cols-1 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm"
@@ -207,12 +244,13 @@
                 alt=""
                 width="600"
                 height="360"
-                loading="lazy"
                 class="w-full h-full md:h-auto md:aspect-video object-cover"
               />
               <div class="col-span-2 md:col-span-1 p-4">
                 <h2 class="text-xl font-semibold tracking-tight mb-2"></h2>
-                <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-2"></p>
+                <p
+                  class="text-gray-600 dark:text-gray-300 leading-relaxed mb-2"
+                ></p>
                 <a
                   href=""
                   class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 underline hover:no-underline"
@@ -228,7 +266,9 @@
               Dit zijn de projecten waar ik het laatst aan werkte, rechtstreeks
               van mijn GitHub.
             </p>
-            <p id="github-laden" class="text-gray-600 dark:text-gray-300">Laden</p>
+            <p id="github-laden" class="text-gray-600 dark:text-gray-300">
+              Laden
+            </p>
             <p id="github-leeg" class="hidden text-gray-600 dark:text-gray-300">
               Geen projecten gevonden, kom later terug.
             </p>
@@ -240,10 +280,16 @@
               class="grid grid-cols-1 md:grid-cols-2 gap-4"
             ></ul>
             <template id="repo-sjabloon">
-              <li class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4">
+              <li
+                class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-4"
+              >
                 <h3 class="text-xl font-semibold tracking-tight mb-2"></h3>
-                <p class="repo-beschrijving text-gray-600 dark:text-gray-300 mb-2"></p>
-                <p class="repo-datum text-sm text-gray-600 dark:text-gray-300 mb-2"></p>
+                <p
+                  class="repo-beschrijving text-gray-600 dark:text-gray-300 mb-2"
+                ></p>
+                <p
+                  class="repo-datum text-sm text-gray-600 dark:text-gray-300 mb-2"
+                ></p>
                 <a
                   href=""
                   class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 underline hover:no-underline"
@@ -254,7 +300,9 @@
           </section>
         </main>
 
-        <aside class="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg p-6">
+        <aside
+          class="bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-lg p-6"
+        >
           <h2 class="text-xl font-semibold tracking-tight mb-4">Categorieën</h2>
           <ul class="flex flex-wrap lg:flex-col gap-1">
             <li>

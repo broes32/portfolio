@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://giel-steegmans.netlify.app/sitemap.xml
